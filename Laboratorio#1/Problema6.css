@@ -1,0 +1,114 @@
+body {
+  background: linear-gradient(135deg, #d57dd2, #851c7e);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Calculadora */
+.Calculadora {
+  width: 325px;
+  padding: 25px;
+  border-radius: 18px; /* más suave */
+  background-color: #1e1e2f;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4); /* más profundidad */
+  text-align: center;
+}
+
+.Calculadora h2 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+/* INPUTS  */
+input {
+  width: 85%; /* centrado visual */
+  padding: 10px;
+  margin-bottom: 11px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  background-color: #2d2d43;
+  color: #fff;
+  text-align: center;
+
+  transition: all 0.2s ease;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+/*EFECTO AL HACER CLICK */
+input:focus {
+  background-color: #3a3a5a;
+  transform: scale(1.03);
+  box-shadow: 0 0 5px #00ffcc;
+}
+
+/* RESULTADO  */
+.result {
+  margin-top: 15px;
+  width: 95%;
+  height: 35px;
+  margin-bottom: 25px;
+  font-size: 18px;
+  border-radius: 10px;
+  background-color: #151515;
+  color: #00ffcc;
+  padding: 11px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 1px;
+}
+
+/* BOTONES */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px; 
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+/* Colores */
+.sum {
+  background-color: #78b566;
+  color: #000;
+}
+
+.rest {
+  background-color: #dc5c69;
+  color: #000;
+}
+
+.mult {
+  background-color: #d9bf70;
+  color: #000;
+}
+
+/* HOVER  */
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* CLICK EFECTO */
+button:active {
+  transform: scale(0.97);
+}

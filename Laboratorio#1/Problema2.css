@@ -1,0 +1,115 @@
+body {
+  background: linear-gradient(135deg, #d57dd2, #851c7e);
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Contenedor principal */
+.contenedor {
+  width: 340px;
+  padding: 30px 25px;
+  border-radius: 20px;
+  background: rgba(30, 30, 47, 0.95);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+/* Título */
+h1 {
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* Label */
+label {
+  color: #bbb;
+  font-size: 14px;
+}
+
+/* Input */
+input[type="number"] {
+  width: 80%;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  font-size: 16px;
+  background-color: #2d2d43;
+  color: #fff;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Efecto al seleccionar */
+input[type="number"]:focus {
+  background-color: #3a3a5a;
+  transform: scale(1.05);
+  box-shadow: 0 0 8px #00ffcc;
+}
+
+/* Botón calcular */
+input[type="submit"] {
+  width: 60%;
+  padding: 12px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #00c9a7, #00ffcc);
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+input[type="submit"]:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0, 255, 204, 0.4);
+}
+
+/* Botón limpiar */
+button {
+  margin-top: 10px;
+  width: 60%;
+  padding: 10px;
+  border: none;
+  border-radius: 12px;
+  background-color: #ff6b6b;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Resultado */
+.resultado {
+  width: 320px;
+  margin: 20px auto 0 auto;
+  padding: 15px;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #0f0f0f, #1a1a1a);
+  color: #00ffcc;
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  text-align: center;
+
+  box-shadow: inset 0 0 10px rgba(0, 255, 204, 0.2);
+  transition: all 0.3s ease;
+}
+
+/*  efecto */
+.resultado:hover {
+  transform: scale(1.02);
+}

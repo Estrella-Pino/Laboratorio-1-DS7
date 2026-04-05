@@ -1,0 +1,86 @@
+body {
+  background: linear-gradient(135deg, #d57dd2, #851c7e);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.contenedor {
+  width: 320px;
+  padding: 25px;
+  border-radius: 18px;
+  background-color: #1e1e2f;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+h1 {
+  color: #fff;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+label {
+  color: #ccc;
+  font-size: 14px;
+}
+
+input[type="number"] {
+  width: 85%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  background-color: #2d2d43;
+  color: #fff;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+input[type="number"]:focus {
+  background-color: #3a3a5a;
+  transform: scale(1.03);
+  box-shadow: 0 0 5px #00ffcc;
+}
+
+input[type="submit"] {
+  width: 60%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background-color: #00c9a7;
+  color: #000;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+input[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: #ff6b6b;
+  color: white;
+  cursor: pointer;
+}
+
+.resultado {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: #111;
+  color: #00ffcc;
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+}
